@@ -313,6 +313,9 @@ Para realizar un switch, se toma el valor del resultado y se decrementa en 1. Es
 		
   			END
 
+# Simulación Proteus
+Link: [Video de Youtube](https://youtu.be/j6OHJU-kuHc)
+
 # Video
 Link: [Video de Youtube](https://www.youtube.com/embed/fEcTEmr6Qyo)
 
